@@ -325,6 +325,9 @@
   .entry-co .loc { color: var(--ink-3); font-weight: 400; }
   @media (min-width: 561px) {
     .entry-co.computing { margin-right: -4rem; }
+    .entry-body.wide-affiliation {
+      grid-template-areas: "role date" "co co" "desc desc" "tags tags" "cw cw";
+    }
   }
   .entry-desc {
     margin: 11px 0 0;
@@ -724,7 +727,7 @@
 
           <article class="entry">
             <div class="logo bleed"><img src="assets/logo-gtece.png" alt="Georgia Tech School of ECE" /></div>
-            <div class="entry-body">
+            <div class="entry-body wide-affiliation">
               <h3 class="entry-role">Machine Learning Researcher</h3>
               <p class="entry-co">GT Institute for Data Engineering and Science<span class="sep">·</span><span class="loc">Atlanta, Georgia</span></p>
               <p class="entry-desc">Optimizing the capabilities and performance of protein language models, advised by Dr. Amirali Aghazadeh.</p>
